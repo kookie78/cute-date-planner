@@ -38,8 +38,8 @@ function saveTime() {
   document.getElementById("app").innerHTML = `
     <img src="images/place.png" class="cute-img" />
     <h2>Choose place 📍</h2>
-    <button onclick="savePlace('Bhaktapur Area')">Bhaktapur Area</button><br><br>
-    <button onclick="savePlace('Kathmandu Area')">Kathmandu Area</button><br><br>
+    <button onclick="savePlace('My room')">Basantpur Area</button><br><br>
+    <button onclick="savePlace('Kathmandu Area')">Jo Tum Chaho</button><br><br>
     <button onclick="savePlace('Lalitpur Area')">Lalitpur Area</button>
   `;
 }
@@ -51,9 +51,9 @@ function savePlace(place) {
     <img src="images/food.png" class="cute-img" />
     <h2>Choose food 🍽️</h2>
     <button onclick="saveFood('Keema Noodles')">Keema Noodles</button><br><br>
-    <button onclick="saveFood('Pork Thukpa')">Pork Thukpa</button><br><br>
+    <button onclick="saveFood('Meeeee')">Pork Thukpa</button><br><br>
     <button onclick="saveFood('Yomari and Bara')">Yomari and Bara</button><br><br>
-    <button onclick="saveFood('Samosa and Sweets')">Samosa and Sweets</button>
+    <button onclick="saveFood('Jerry and Sweets')">Samosa and Sweets</button>
   `;
 }
 
@@ -79,8 +79,9 @@ function saveTransport(transport) {
     <p class="confirmation-text">
       I will be coming by <strong>${selectedTransport}</strong> to pick you up, 
       and we will go to <strong>${selectedPlace}</strong> at <strong>${selectedTime}</strong>. 
-      You will be enjoying <strong>${selectedFood}</strong>. 
-      Be ready with lots of love 😘. I love you dherai 💖
+      You will be enjoying <strong>${selectedFood}</strong> with me. 
+      Be ready with lots of love 😘. I love you dherai mero maya chuppa chuppa💖
     </p>
   `;
 }
+
