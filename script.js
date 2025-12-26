@@ -80,8 +80,8 @@ function saveTransport(transport) {
       I will be coming by <strong>${selectedTransport}</strong> to pick you up, 
       and we will go to <strong>${selectedPlace}</strong> at <strong>${selectedTime}</strong>. 
       You will be enjoying <strong>${selectedFood}</strong> with me. 
-      Be ready with lots of love 😘. I love you dherai mero maya chuppa chuppa💖
     </p>
   `;
 }
+
 
