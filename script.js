@@ -38,8 +38,8 @@ function saveTime() {
   document.getElementById("app").innerHTML = `
     <img src="images/place.png" class="cute-img" />
     <h2>Choose place 📍</h2>
-    <button onclick="savePlace('My room')">Basantpur Area</button><br><br>
-    <button onclick="savePlace('Kathmandu Area')">Jo Tum Chaho</button><br><br>
+    <button onclick="savePlace('Basantpur Area')">Basantpur Area</button><br><br>
+    <button onclick="savePlace('Kathmandu Area')">Kathmandu Area</button><br><br>
     <button onclick="savePlace('Lalitpur Area')">Lalitpur Area</button>
   `;
 }
@@ -83,6 +83,7 @@ function saveTransport(transport) {
     </p>
   `;
 }
+
 
 
 
