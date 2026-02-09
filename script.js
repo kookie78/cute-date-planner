@@ -51,7 +51,7 @@ function savePlace(place) {
     <img src="images/food.png" class="cute-img" />
     <h2>Choose food 🍽️</h2>
     <button onclick="saveFood('Keema Noodles')">Keema Noodles</button><br><br>
-    <button onclick="saveFood('Meeeee')">Pork Thukpa</button><br><br>
+    <button onclick="saveFood('Pork Thukpa')">Pork Thukpa</button><br><br>
     <button onclick="saveFood('Yomari and Bara')">Yomari and Bara</button><br><br>
     <button onclick="saveFood('Jerry and Sweets')">Samosa and Sweets</button>
   `;
@@ -83,5 +83,6 @@ function saveTransport(transport) {
     </p>
   `;
 }
+
 
 
